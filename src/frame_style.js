@@ -11,7 +11,8 @@ const attachBaseStyle = element => {
 
   .anu-chat-overlay-inner .stream-chat-header,
   .anu-chat-overlay-inner .channel-leaderboard,
-  .anu-chat-overlay-inner .tw-absolute.tw-full-width.tw-z-above {
+  .anu-chat-overlay-inner .tw-absolute.tw-full-width.tw-z-above,
+  .anu-chat-overlay-inner [class*="community-highlight-stack"] {
     display: none !important;
   }
 
@@ -111,7 +112,7 @@ const STYLE_TO_SETTINGS_FN = {
 }
 
 const TOGGLES_SELECTORS = {
-  username: '.chat-line__message > *:nth-child(-n+3)',
+  username: '.chat-line__username-container, .chat-line__message--badges, .chat-line__username-container + span[aria-hidden="true"]',
   timestamp: '.anu-chat-overlay-container .vod-message > .vod-message__header'
 }
 
